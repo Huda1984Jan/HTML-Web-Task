@@ -1,0 +1,380 @@
+/* خلّي كل العناصر تعتمد border-box عشان ما يصير تمدد أفقي */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/*============================================================*/
+/* رأس الصفحة */
+header {
+    background-color: #9c82bc;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2f6fed;
+}
+
+h2 {
+    text-align: right;
+    margin-bottom: 20px;
+    color: #2f6fed;
+}
+
+h3 {
+    text-align: right;
+    margin-bottom: 20px;
+    color: #3e0868;
+}
+
+header h2 {
+    text-align: center;
+    color: #ed2f8b;
+}
+
+/*============================================================*/
+/* إعدادات عامة */
+body {
+    font-family: "Tajawal", Arial, sans-serif;
+    margin: 0;
+    padding: 0 10px;
+    direction: rtl;
+    padding-inline-start: 4px;
+}
+
+/* نمط عام  */
+.header-box,
+.main-box,
+.footer-box {
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border: 1px solid #957cb4;
+}
+
+/*============================================================*/
+.header-box {
+    position: relative;
+    background: #9c82bc;
+    color: #fff;
+    text-align: center;
+    padding: 24px 20px;
+    padding-inline-start: 20;
+    padding-inline-end: 24;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, .18);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.4;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, .1);
+    transition: background-color .3s ease;
+}
+
+/* الأيقونة الصغيرة على اليسار */
+.brand-icon {
+    position: absolute;
+    inset-inline-end: 24px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 2px solid rgba(255, 255, 255, .6);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, .18);
+}
+
+/* شكل الأيقونة */
+.brand-icon.is-circle {
+    border-radius: 50%;
+}
+
+.brand-icon.is-square {
+    border-radius: 12px;
+}
+
+/*============================================================*/
+/* تخصيص محتوى الأوسط */
+.main-box {
+    background-color: #f9fafb;
+    width: 100%;
+}
+
+/* قائمة الروابط */
+.main-content {
+    display: flex;
+    justify-content: center;
+
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 20px;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #2563eb;
+    color: #fff;
+}
+
+/*============================================================*/
+/* القسم العام */
+/* ====== تقسيم الصفحة بنصين: يمين نص / يسار وسائط ====== */
+.two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: start;
+    max-width: 95%;
+    margin: 24px auto;
+    padding: 0 10px;
+    padding-inline-start: 4px;
+}
+
+.col {
+    min-width: 0;
+}
+
+/* اجعل info-section داخل العمود بدون تضييق */
+.two-col .info-section {
+    max-width: 100%;
+    margin: 0;
+    text-align: center;
+}
+
+/* ====== وسائط داخل العمود الأيسر ====== */
+.info-section {
+    text-align: center;
+    max-width: 600px;
+    margin: auto;
+}
+
+.info-section h2 {
+    color: #2f6fed;
+    margin-bottom: 20px;
+}
+
+/*============================================================*/
+/* الكرت */
+.media-card {
+    background: rgba(228, 207, 234, 0.8);
+    border-radius: 12px;
+    padding: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    margin-bottom: 20px;
+}
+
+/* الوسائط داخل الكرت */
+.media-card .media audio,
+img,
+video {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+}
+
+.search-card {
+    max-width: 400px;
+    width: 100%;
+    background-color: #ece9f0;
+    border-radius: 12px;
+    padding: 10px;
+    box-shadow: 0 4px 20px black;
+    margin: 0 auto 20px;
+    text-align: right;
+
+}
+
+.search-card li {
+    list-style: none;
+
+}
+
+.search-card a {
+    text-decoration: none;
+    color: black;
+}
+
+.search-card h2 {
+    text-align: center;
+}
+
+.search-card input[type="checkbox"] {
+    margin-left: 6px;
+    /* المسافة بين الأيقونة والنص */
+    margin-right: 0;
+    /* يضمن محاذاة مناسبة مع النص العربي */
+
+}
+
+.search-card input[type="radio"] {
+    margin-left: 6px;
+    /* المسافة بين الأيقونة والنص */
+    margin-right: 0;
+    /* يضمن محاذاة مناسبة مع النص العربي */
+}
+
+/*============================================================*/
+/* نموذج التواصل */
+.container {
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    margin: 30px 0 30px auto;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #444;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: greenyellow;
+    box-shadow: 0 0 4px rgba(47, 111, 237, 0.3);
+}
+
+/*==================send==========================================*/
+button {
+    width: 100%;
+    background-color: rgb(134, 32, 178);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #de3fef;
+}
+
+.status {
+    margin-top: 10px;
+    font-size: 14px;
+    text-align: center;
+    color: green;
+}
+
+/*==================profile==========================================*/
+
+.user-info {
+    max-width: 400px;
+}
+
+.user-info label {
+    display: inline-block;
+    width: 120px;
+    font-weight: bold;
+    margin: 6px 0;
+}
+
+.user-info input {
+    display: inline-block;
+    width: calc(100% - 130px);
+    padding: 6px 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f8f8f8;
+}
+
+/*==================table==========================================*/
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: system-ui, Arial, sans-serif;
+    font-size: 16px;
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.styled-table thead {
+    background-color: #9c82bc;
+    color: #fff;
+}
+
+.styled-table th,
+.styled-table td {
+    padding: 12px 15px;
+    text-align: center;
+}
+
+.styled-table tbody tr {
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.styled-table tbody tr:nth-child(even) {
+    background-color: #f8f9fc;
+}
+
+.styled-table tbody tr:hover {
+    background-color: #eef3ff;
+}
+
+.styled-table a {
+    color: #2f66d2;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.styled-table a:hover {
+    text-decoration: underline;
+}
+
+/*============================================================*/
+/* تخصيص الذيل */
+.footer-box {
+    background-color: #9c82bc;
+    color: white;
+    padding: 10px;
+    text-align: left;
+    position: relative;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    font-size: 14px;
+    z-index: 1000;
+}

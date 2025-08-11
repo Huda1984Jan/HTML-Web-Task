@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل معنا</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="header-box">
+        <section>
+            <p>تواصل معنا</p>
+            <p>نحن هنا من أجلك</p>
+            <a href="index.html" id="homeLink">العودة الى الصفحة الرئيسية</a>
+
+        </section>
+        <img class="brand-icon is-circle" src="images/Dr.Mohammed.png" alt="شعار المنصة">
+    </div>
+    <!---->
+    <main class="main-box">
+        <section class="two-col"><!-- يمين: النص -->
+            <div class="col text-side">
+                <b>
+                    <h3>
+                        <p>إذا كان لديك أي استفسار أو اقتراح، لا تتردد في التواصل معنا عبر النموذج التالي:</p>
+                    </h3>
+                </b>
+                <section class="contact-wide"> <!-- النموذج تحت العمودين -->
+                    <form>
+                        <h2>نموذج التواصل</h2>
+
+                        <label>الاسم:</label>
+                        <input type="text" id="name" name="name" placeholder="أدخل اسمك" required><br>
+
+                        <label>البريد:</label>
+                        <input type="email" id="email" name="email" placeholder="example@email.com" required><br>
+
+                        <label>الموضوع:</label>
+                        <input type="subject" id="sub" name="subject" placeholder="أضف عنوان للرسالة" required><br>
+
+                        <label>الرسالة:</label>
+                        <textarea id="message" name="message" rows="5" placeholder="اكتب رسالتك هنا"
+                            required></textarea><br>
+
+                        <button type="submit">إرسال</button>
+                        <p class="status" id="status">
+                    </form>
+            </div>
+            <div class="col media-side">
+                <section>
+                    <h2>معلومات التواصل</h2>
+                    <p>📧 البريد الإلكتروني: contact@academy.com</p>
+                    <p>📞 الهاتف: +966 123 456 789</p>
+                    <p>📍 العنوان: الرياض، المملكة العربية السعودية</p>
+                </section>
+
+                <div class="media-card">
+                    <img src="images/location.png" alt="صورة الموقع">
+                </div>
+            </div>
+        </section>
+        </section>
+        <script>
+            document.getElementById('homeLink').addEventListener('click', function (e) {
+                e.preventDefault();
+                // يستبدل الصفحة الحالية بالرئيسية (ما فيه رجوع لصفحة التواصل)
+                window.location.replace('index.html');
+            });
+        </script>
+    </main>
+</body>
+<!--Footer Details-->
+<footer>
+    <div class="footer-box">
+        <p>جميع الحقوق محفوظة - هدى محمد &copy; 2025</p>
+    </div>
+</footer>
+
+</html>

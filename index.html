@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<!--
+* مشروع HTML النهائي المتكامل
+* تم إنشاؤه بواسطة هدى محمد
+* تاريخ الإنشاء: 2025/08
+* وصف: هذا المشروع يستخدم HTML5 لإنشاء هيكل صفحة ويب بسيط يتضمن رأس، محتوى رئيسي، وتذييل.
+* ملاحظة: هذا المشروع يستخدم العناصر الدلالية الجديدة في HTML5.
+* تستخدم <header> و <main> و <footer>
+* لتحديد هيكل الصفحة بشكل أفضل.
+* هذا يسهل على محركات البحث وقراءة الشاشة فهم محتوى الصفحة.
+-->
+<!--Header Details-->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--<title>مشروع HTML النهائي المتكامل </title>-->
+    <title> منصة البرمجة الاحترافية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<!--Body Details-->
+
+<body>
+    <div class="header-box">
+        <h1>مرحبا بكم في منصة البرمجة الاحترافية</h1>
+        <p>تعلم البرمجة مع أفضل الدورات التدريبية</p>
+        <img class="brand-icon is-circle" src="images/Dr.Mohammed.png" alt="شعار المنصة">
+
+    </div>
+    <div class="main-content">
+        <nav>
+            <ul>
+                <li><a href="courses.html" id="coursesLink">الدورات</a></li>
+                <li><a href="dashboard.html" id="dashboardLink">لوحة التحكم</a></li>
+                <li><a href="profile.html" id="profileLink">الملف الشخصي</a></li>
+                <li><a href="settings.html" id="settingsLink">الإعدادات</a></li>
+                <li><a href="subscribe.html" id="subscribeLink">الاشتراك</a></li>
+                <li><a href="search.html" id="searchLink">بحث</a></li>
+                <li><a href="contact.html" id="contactLink">تواصل معنا</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <main class="main-box">
+        <section class="two-col"><!-- يمين: النص -->
+            <div class="col text-side">
+                <section>
+                    <h2>مقدمة عن المنصة</h2>
+                    <p>تهدف هذه المنصة إلى تعليم HTML بأسلوب عملي واحترافي عبر 20 يومًا متتاليًا.</p>
+                </section>
+
+                <section>
+                    <h2>مقالات مميزة</h2>
+                    <article>
+                        <h3>لماذا HTML هي الأساس؟</h3>
+                        <p>HTML هي اللغة الأساسية لبناء صفحات الويب. بدونها، لا يمكنك عرض أي محتوى على المتصفح.</p>
+                    </article>
+                    <article>
+                        <h3>نصائح لتعلم HTML بسرعة</h3>
+                        <p>ابدأ بالمشاريع العملية، واحرص على كتابة الكود بنفسك بدلًا من النسخ واللصق.</p>
+                    </article>
+                </section>
+                <!-- نموذج التواصل -->
+                <section class="contact-wide"> <!-- النموذج تحت العمودين -->
+                    <form>
+                        <h2>نموذج تواصل سريع</h2>
+
+
+                        <label>الاسم:</label><br>
+                        <input type="text" id="name" name="name" placeholder="أدخل اسمك" required><br><br>
+
+                        <label>البريد:</label><br>
+                        <input type="email" id="email" name="email" placeholder="example@email.com" required><br>
+
+                        <label>رسالتك:</label><br>
+                        <textarea id="message" name="message" rows="5" placeholder="اكتب رسالتك هنا"
+                            required></textarea><br>
+
+                        <button type="submit">إرسال</button>
+                        <p class="status" id="status"></p>
+
+
+                    </form>
+                </section>
+
+            </div>
+
+            <div class="col media-side"><!-- يسار: الصور -->
+                <section class="info-section">
+                    <h2>معلومات إضافية</h2>
+
+                    <div class="media-card">
+                        <img src="images/HCJicons.png" alt="صورة معلوماتية">
+                        <br>
+                        <p>هذه صورة توضح بعض المعلومات الأساسية حول HTML5.</p>
+
+                        <audio controls>
+                            <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+                            <p>متصفحك لا يدعم تشغيل الصوت.</p>
+                        </audio>
+                        <p>مرفق ايضا صوت</p>
+                    </div>
+
+                    <div class="media-card">
+                        <video class="media" controls>
+                            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </section>
+            </div>
+
+    </main>
+    <!--Footer Details-->
+    <footer>
+        <div class="footer-box">
+            <p>جميع الحقوق محفوظة - هدى محمد &copy; 2025</p>
+        </div>
+    </footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('a[target]').forEach(a => a.removeAttribute('target'));
+        });
+    </script>
+
+</body>
+
+</html>
